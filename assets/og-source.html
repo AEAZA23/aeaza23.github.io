@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #f3f0e8;
+    color: #191816;
+    font-family: "Avenir Next", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 54px 62px 46px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+  .top { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(25,24,22,.2); padding-bottom: 22px; position: relative; z-index: 1; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .mark { width: 46px; height: 46px; border: 1px solid #191816; display: grid; place-items: center; font-family: "Songti SC", "SimSun", serif; font-size: 25px; }
+  .brand-name { font-family: "Songti SC", "SimSun", serif; font-size: 25px; letter-spacing: .14em; line-height: 1.1; }
+  .brand-sub { font-size: 9px; letter-spacing: .26em; text-transform: uppercase; color: #7b766a; margin-top: 4px; }
+  .kicker { font-family: Consolas, monospace; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #7b766a; }
+  .main { position: relative; z-index: 1; }
+  h1 {
+    margin: 0;
+    font-family: "Songti SC", "SimSun", "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 118px;
+    letter-spacing: -.055em;
+    line-height: 1.02;
+  }
+  h1 .accent { color: #b34325; font-style: italic; }
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; border-top: 1px solid rgba(25,24,22,.2); padding-top: 18px; position: relative; z-index: 1; }
+  .desc { font-size: 15px; letter-spacing: .02em; color: #45423b; line-height: 1.7; }
+  .meta { font-family: Consolas, monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: #7b766a; text-align: right; line-height: 1.9; }
+  .accent-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #b34325; margin-right: 9px; vertical-align: 1px; }
+</style>
+  <link rel="canonical" href="https://aeaza23.github.io/assets/og-source.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"余白","url":"https://aeaza23.github.io/assets/og-source.html","inLanguage":"zh-CN"}</script>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">
+      <div class="mark">余</div>
+      <div>
+        <div class="brand-name">余白</div>
+        <div class="brand-sub">Yubai / Journal</div>
+      </div>
+    </div>
+    <div class="kicker">A quiet corner on the internet</div>
+  </div>
+
+  <div class="main">
+    <h1>把日子，<br>写<span class="accent">慢</span>一点。</h1>
+  </div>
+
+  <div class="bottom">
+    <div class="desc"><span class="accent-dot"></span>记录设计、代码与日常的微小观察</div>
+    <div class="meta">Personal blog · 2026<br>Hosted on GitHub Pages</div>
+  </div>
+</body>
+</html>

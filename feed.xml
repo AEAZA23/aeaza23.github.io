@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>余白 · 把日子写慢一点</title>
+    <link>https://aeaza23.github.io/</link>
+    <description>记录设计、代码与日常的微小观察，把日子写慢一点。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 03 Dec 2026 20:00:00 +0800</lastBuildDate>
+    <atom:link href="https://aeaza23.github.io/feed.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>把生活调成静音之后</title>
+      <link>https://aeaza23.github.io/posts/slow-living.html</link>
+      <guid isPermaLink="true">https://aeaza23.github.io/posts/slow-living.html</guid>
+      <description>当通知声停下来，时间才重新有了纹理。关于注意力、留白，以及那些被我们错过的安静。</description>
+      <pubDate>Thu, 03 Dec 2026 20:00:00 +0800</pubDate>
+      <category>日常</category>
+    </item>
+
+    <item>
+      <title>写作是一种缓慢的思考</title>
+      <link>https://aeaza23.github.io/posts/writing-as-thinking.html</link>
+      <guid isPermaLink="true">https://aeaza23.github.io/posts/writing-as-thinking.html</guid>
+      <description>我们总以为要先想清楚才能动笔。但很多时候，正是在写的过程中，模糊的念头才慢慢有了形状。</description>
+      <pubDate>Sat, 21 Nov 2026 20:00:00 +0800</pubDate>
+      <category>写作</category>
+    </item>
+
+    <item>
+      <title>在城市里散步</title>
+      <link>https://aeaza23.github.io/posts/walking-the-city.html</link>
+      <guid isPermaLink="true">https://aeaza23.github.io/posts/walking-the-city.html</guid>
+      <description>不设目的地，不戴耳机，沿着一条陌生的街走到天黑。走路，是身体对城市最缓慢的阅读。</description>
+      <pubDate>Mon, 09 Nov 2026 20:00:00 +0800</pubDate>
+      <category>观察</category>
+    </item>
+  </channel>
+</rss>
